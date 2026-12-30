@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Developer profile code">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#192530"/><stop offset="1" stop-color="#10171f"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="208" rx="12" fill="url(#bg)" stroke="#354b5c"/>
+<path d="M1 43H1199 M52 58V190" stroke="#344754"/>
+<g fill="#7799ad"><circle cx="22" cy="22" r="5"/><circle cx="39" cy="22" r="5" opacity=".65"/><circle cx="56" cy="22" r="5" opacity=".35"/></g>
+<g font-family="Consolas,monospace" font-size="16" fill="#9caebb"><text x="77" y="28">profile.js</text><text x="1056" y="28" fill="#90b4c8">PREVIEW</text></g>
+<g font-family="Consolas,monospace" font-size="21" fill="#c9d2d9">
+<g font-size="14" fill="#647b8b"><text x="19" y="78">01</text><text x="19" y="110">02</text><text x="19" y="142">03</text><text x="19" y="174">04</text></g>
+<text x="70" y="78"><tspan fill="#88afc8">const</tspan> profile = {</text>
+<text x="95" y="110">name: <tspan fill="#c2ad87">"Bayoumi"</tspan>, handle: <tspan fill="#c2ad87">"v5um"</tspan>,</text>
+<text x="95" y="142">mindset: <tspan fill="#c2ad87">"keep learning"</tspan></text>
+<text x="70" y="174">};</text></g>
+<g transform="translate(1015 123)" fill="none" stroke="#779fb7"><circle r="48" opacity=".35"/><g><path d="M0 -46 A46 46 0 0 1 40 -23 M46 0 A46 46 0 0 1 23 40 M0 46 A46 46 0 0 1 -40 23 M-46 0 A46 46 0 0 1 -23 -40" stroke-width="2"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="35s" repeatCount="indefinite"/></g><path d="M-15 -10L-27 0L-15 10 M15 -10L27 0L15 10 M5 -15L-5 15" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
