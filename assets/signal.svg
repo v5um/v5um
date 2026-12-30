@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Crimson signal divider">
+<defs><linearGradient id="r"><stop stop-color="#650801"/><stop offset=".5" stop-color="#ff3323"/><stop offset="1" stop-color="#aebfcb"/></linearGradient></defs>
+<rect width="1200" height="64" rx="12" fill="#101216"/>
+<path d="M24 32H370 L390 32 405 14 421 50 438 22 450 32 H1176" fill="none" stroke="url(#r)" stroke-width="2"/>
+<circle cx="24" cy="32" r="4" fill="#ff3e2f"/><circle cx="1176" cy="32" r="4" fill="#aebfcb"/>
+<circle cx="0" cy="32" r="3" fill="#ff8b42"><animate attributeName="cx" from="24" to="1176" dur="5s" repeatCount="indefinite"/></circle>
+</svg>
