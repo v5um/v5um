@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Developer profile configuration">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#17191d"/><stop offset="1" stop-color="#0b0d10"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#b)" stroke="#681d17"/>
+<path d="M1 48H1199" stroke="#541e1a"/>
+<g font-family="Consolas,Menlo,monospace">
+<text x="26" y="31" font-size="16" fill="#bfc9d1">●  profile.config</text>
+<text x="1040" y="31" font-size="14" fill="#afc0cd">READ ONLY</text>
+<g font-size="19" fill="#c4cbd2">
+<text x="30" y="82" fill="#697580">01</text><text x="76" y="82"><tspan fill="#f2665b">profile</tspan> = {</text>
+<text x="30" y="113" fill="#697580">02</text><text x="100" y="113">handle: <tspan fill="#ff5d50">"iY0MEE"</tspan>,</text>
+<text x="30" y="144" fill="#697580">03</text><text x="100" y="144">workspace: <tspan fill="#ff7541">"GitHub"</tspan>,</text>
+<text x="30" y="175" fill="#697580">04</text><text x="100" y="175">approach: <tspan fill="#ff5d50">"build and learn"</tspan></text>
+<text x="30" y="206" fill="#697580">05</text><text x="76" y="206">}</text>
+</g>
+</g>
+<g transform="translate(805 78)" font-family="Consolas,Menlo,monospace">
+<text y="12" font-size="14" letter-spacing="2" fill="#87929d">PROFILE MODULE</text>
+<path d="M0 29H355" stroke="#591e19"/>
+<text y="62" font-size="20" fill="#afc0cd">01 / Identity</text>
+<text y="94" font-size="20" fill="#ff7541">02 / Repositories</text>
+<text y="126" font-size="20" fill="#ff5d50">03 / Activity</text>
+</g></svg>
