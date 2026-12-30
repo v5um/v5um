@@ -10,6 +10,24 @@ I'm **iY0MEE**. I use this space to build projects, explore development ideas, a
 
 <img src="./assets/profile-console.svg" alt="Syntax-highlighted developer profile configuration and system status" width="100%" />
 
+<details>
+<summary>Explore the profile code</summary>
+
+```js
+const profile = {
+  handle: "iY0MEE",
+  workspace: "GitHub",
+  workflow: ["build", "test", "iterate"],
+  mindset: "keep learning"
+};
+```
+
+</details>
+
+## Interactive console
+
+[Download the interactive console](https://github.com/iY0MEE/iY0MEE/raw/refs/heads/main/docs/index.html) and open the HTML file in your browser. Explore the reactor, adjust its glow, and switch code views.
+
 ## Projects
 
 | Repository | Description |
