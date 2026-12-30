@@ -1,22 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Developer profile configuration">
-<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#17191d"/><stop offset="1" stop-color="#0b0d10"/></linearGradient></defs>
-<rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#b)" stroke="#681d17"/>
-<path d="M1 48H1199" stroke="#541e1a"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="iY0MEE developer console with syntax-highlighted profile code">
+<defs>
+ <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#17191e"/><stop offset=".55" stop-color="#0b0d11"/><stop offset="1" stop-color="#181b20"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#64201d"/><stop offset=".46" stop-color="#fa4934"/><stop offset="1" stop-color="#697580"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#84909b" stroke-opacity=".07"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#panel)" stroke="url(#edge)"/>
+<rect x="14" y="55" width="1172" height="250" rx="8" fill="url(#grid)"/>
+<path d="M1 52H1199 M710 68V301" stroke="#353a42"/>
 <g font-family="Consolas,Menlo,monospace">
-<text x="26" y="31" font-size="16" fill="#bfc9d1">●  profile.config</text>
-<text x="1040" y="31" font-size="14" fill="#afc0cd">READ ONLY</text>
-<g font-size="19" fill="#c4cbd2">
-<text x="30" y="82" fill="#697580">01</text><text x="76" y="82"><tspan fill="#f2665b">profile</tspan> = {</text>
-<text x="30" y="113" fill="#697580">02</text><text x="100" y="113">handle: <tspan fill="#ff5d50">"iY0MEE"</tspan>,</text>
-<text x="30" y="144" fill="#697580">03</text><text x="100" y="144">workspace: <tspan fill="#ff7541">"GitHub"</tspan>,</text>
-<text x="30" y="175" fill="#697580">04</text><text x="100" y="175">approach: <tspan fill="#ff5d50">"build and learn"</tspan></text>
-<text x="30" y="206" fill="#697580">05</text><text x="76" y="206">}</text>
+ <g fill="#ff4935"><circle cx="25" cy="27" r="5"/><circle cx="42" cy="27" r="5" opacity=".65"/><circle cx="59" cy="27" r="5" opacity=".35"/></g>
+ <text x="82" y="33" font-size="16" fill="#c3cbd4">profile.config.js</text>
+ <text x="1045" y="33" font-size="14" fill="#ff7353">●  LOADED</text>
+ <g font-size="20" fill="#c4cbd3">
+  <g font-size="14" fill="#67717d" text-anchor="end">
+   <text x="46" y="94">01</text><text x="46" y="126">02</text><text x="46" y="158">03</text><text x="46" y="190">04</text><text x="46" y="222">05</text><text x="46" y="254">06</text>
+  </g>
+  <path d="M60 73V266" stroke="#434951"/>
+  <text x="79" y="94"><tspan fill="#ff614b">const</tspan> profile = {</text>
+  <text x="104" y="126">handle: <tspan fill="#ff7955">"iY0MEE"</tspan>,</text>
+  <text x="104" y="158">focus: <tspan fill="#ff7955">"development"</tspan>,</text>
+  <text x="104" y="190">workflow: [<tspan fill="#ff7955">"build"</tspan>, <tspan fill="#ff7955">"test"</tspan>, <tspan fill="#ff7955">"iterate"</tspan>],</text>
+  <text x="104" y="222">mindset: <tspan fill="#ff7955">"keep learning"</tspan></text>
+  <text x="79" y="254">};</text>
+ </g>
+ <g transform="translate(749 83)">
+  <text y="13" font-size="14" letter-spacing="2" fill="#a6b0bc">SYSTEM STATUS</text>
+  <path d="M0 29H408" stroke="#434951"/>
+  <text y="63" font-size="17" fill="#e0e5eb">PROFILE MODULE</text>
+  <g fill="#ff4d36">
+   <rect y="80" width="48" height="5" rx="2"/><rect x="55" y="80" width="48" height="5" rx="2"/><rect x="110" y="80" width="48" height="5" rx="2"/><rect x="165" y="80" width="48" height="5" rx="2"/><rect x="220" y="80" width="48" height="5" rx="2"/><rect x="275" y="80" width="48" height="5" rx="2"/>
+   <animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/>
+  </g>
+  <text y="120" font-size="16" fill="#9ba7b3">GITHUB WORKSPACE</text>
+  <path d="M0 140H408" stroke="#434951"/>
+  <text y="168" font-size="16" fill="#ff7353">●  ACTIVE</text>
+ </g>
 </g>
-</g>
-<g transform="translate(805 78)" font-family="Consolas,Menlo,monospace">
-<text y="12" font-size="14" letter-spacing="2" fill="#87929d">PROFILE MODULE</text>
-<path d="M0 29H355" stroke="#591e19"/>
-<text y="62" font-size="20" fill="#afc0cd">01 / Identity</text>
-<text y="94" font-size="20" fill="#ff7541">02 / Repositories</text>
-<text y="126" font-size="20" fill="#ff5d50">03 / Activity</text>
-</g></svg>
+<path d="M18 302H1182" stroke="#822a23" stroke-opacity=".6"/>
+</svg>
