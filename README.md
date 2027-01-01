@@ -50,7 +50,7 @@ HTML · Python · C++ · C · C# · SQL · AI Automation
 
 ## Featured project
 
-[![GitHub profile project card](./assets/profile-card.png)](https://github.com/v5um/v5um)
+[![GitHub profile project card](./assets/featured-profile.svg)](https://github.com/v5um/v5um)
 
 ## Connect
 
