@@ -119,6 +119,31 @@ It returns unique rows from the selected columns.
 
 </details>
 
+## Interactive forest gallery
+
+Explore the illustrated scenes. Expand a scene to reveal its animated landscape.
+
+<details>
+<summary>🌲 Dusk forest</summary>
+
+<img src="./assets/scene-dusk.svg" alt="Animated dusk forest" width="100%" />
+
+</details>
+
+<details>
+<summary>🌫️ Misty valley</summary>
+
+<img src="./assets/scene-mist.svg" alt="Animated misty valley" width="100%" />
+
+</details>
+
+<details>
+<summary>🌙 Moonlit grove</summary>
+
+<img src="./assets/scene-moon.svg" alt="Animated moonlit grove" width="100%" />
+
+</details>
+
 ## Featured project
 
 [![GitHub profile project card](./assets/profile-card.png)](https://github.com/v5um/v5um)
