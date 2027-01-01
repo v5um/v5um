@@ -35,13 +35,13 @@ const profile = {
 
 <div align="center">
 
-<a href="#html"><img src="./assets/skill-html.svg" alt="HTML" width="13%" /></a>
-<a href="#python"><img src="./assets/skill-python.svg" alt="Python" width="13%" /></a>
-<a href="#c"><img src="./assets/skill-cpp.svg" alt="C++" width="13%" /></a>
-<a href="#c"><img src="./assets/skill-c.svg" alt="C" width="13%" /></a>
-<a href="#csharp"><img src="./assets/skill-csharp.svg" alt="C#" width="13%" /></a>
-<a href="#sql"><img src="./assets/skill-sql.svg" alt="SQL" width="13%" /></a>
-<a href="#ai-automation"><img src="./assets/skill-ai-automation.svg" alt="AI Automation" width="13%" /></a>
+<a href="#html-example"><img src="./assets/skill-html.svg" alt="HTML" width="13%" /></a>
+<a href="#python-example"><img src="./assets/skill-python.svg" alt="Python" width="13%" /></a>
+<a href="#cpp-example"><img src="./assets/skill-cpp.svg" alt="C++" width="13%" /></a>
+<a href="#c-example"><img src="./assets/skill-c.svg" alt="C" width="13%" /></a>
+<a href="#csharp-example"><img src="./assets/skill-csharp.svg" alt="C#" width="13%" /></a>
+<a href="#sql-example"><img src="./assets/skill-sql.svg" alt="SQL" width="13%" /></a>
+<a href="#ai-automation-example"><img src="./assets/skill-ai-automation.svg" alt="AI Automation" width="13%" /></a>
 
 </div>
 
@@ -51,7 +51,7 @@ HTML · Python · C++ · C · C# · SQL · AI Automation
 
 Select a skill card above to jump to its example, then expand the code.
 
-### HTML
+### HTML example
 
 <details>
 <summary>View HTML example</summary>
@@ -62,7 +62,7 @@ Select a skill card above to jump to its example, then expand the code.
 
 </details>
 
-### Python
+### Python example
 
 <details>
 <summary>View Python example</summary>
@@ -74,7 +74,7 @@ print(", ".join(skills))
 
 </details>
 
-### C++
+### Cpp example
 
 <details>
 <summary>View C++ example</summary>
@@ -88,7 +88,7 @@ int main() {
 
 </details>
 
-### C
+### C example
 
 <details>
 <summary>View C example</summary>
@@ -103,7 +103,7 @@ int main(void) {
 
 </details>
 
-### C#
+### CSharp example
 
 <details>
 <summary>View C# example</summary>
@@ -114,7 +114,7 @@ Console.WriteLine("Hello, v5um!");
 
 </details>
 
-### SQL
+### SQL example
 
 <details>
 <summary>View SQL example</summary>
@@ -125,7 +125,7 @@ SELECT name FROM skills ORDER BY name;
 
 </details>
 
-### AI Automation
+### AI Automation example
 
 <details>
 <summary>View AI Automation example</summary>
