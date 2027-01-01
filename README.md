@@ -8,6 +8,8 @@
 
 </div>
 
+[About](#about-me) · [Console](#developer-console) · [Skills](#technical-skills) · [Code lab](#code-lab) · [Connect](#connect)
+
 ## About me
 
 I'm **Bayoumi** (v5um). This is my space for development projects, creative experiments, and the ideas I'm learning from.
@@ -34,6 +36,88 @@ const profile = {
 <img src="./assets/skills.svg" alt="HTML, Python, C++, C, C#, SQL, AI Automation" width="100%" />
 
 HTML · Python · C++ · C · C# · SQL · AI Automation
+
+## Code lab
+
+Choose a language to expand its example.
+
+<details>
+<summary>HTML</summary>
+
+```html
+<h1>Hello, I’m Bayoumi</h1>
+```
+
+</details>
+
+<details>
+<summary>Python</summary>
+
+```python
+skills = ["Python", "C++", "SQL"]
+print(", ".join(skills))
+```
+
+</details>
+
+<details>
+<summary>C++</summary>
+
+```cpp
+#include <iostream>
+int main() {
+    std::cout << "Hello, v5um!\n";
+}
+```
+
+</details>
+
+<details>
+<summary>C</summary>
+
+```c
+#include <stdio.h>
+int main(void) {
+    puts("Hello, v5um!");
+    return 0;
+}
+```
+
+</details>
+
+<details>
+<summary>C#</summary>
+
+```csharp
+Console.WriteLine("Hello, v5um!");
+```
+
+</details>
+
+<details>
+<summary>SQL</summary>
+
+```sql
+SELECT name FROM skills ORDER BY name;
+```
+
+</details>
+
+<details>
+<summary>AI Automation</summary>
+
+```text
+Input → Classify → Generate → Review → Output
+```
+
+</details>
+
+<details>
+<summary>Quick challenge · What does SELECT DISTINCT do?</summary>
+
+It returns unique rows from the selected columns.
+
+</details>
 
 ## Featured project
 
