@@ -33,16 +33,28 @@ const profile = {
 
 ## Technical skills
 
-<img src="./assets/skills.svg" alt="HTML, Python, C++, C, C#, SQL, AI Automation" width="100%" />
+<div align="center">
+
+<a href="#html"><img src="./assets/skill-html.svg" alt="HTML" width="13%" /></a>
+<a href="#python"><img src="./assets/skill-python.svg" alt="Python" width="13%" /></a>
+<a href="#c"><img src="./assets/skill-cpp.svg" alt="C++" width="13%" /></a>
+<a href="#c"><img src="./assets/skill-c.svg" alt="C" width="13%" /></a>
+<a href="#csharp"><img src="./assets/skill-csharp.svg" alt="C#" width="13%" /></a>
+<a href="#sql"><img src="./assets/skill-sql.svg" alt="SQL" width="13%" /></a>
+<a href="#ai-automation"><img src="./assets/skill-ai-automation.svg" alt="AI Automation" width="13%" /></a>
+
+</div>
 
 HTML · Python · C++ · C · C# · SQL · AI Automation
 
 ## Code lab
 
-Choose a language to expand its example.
+Select a skill card above to jump to its example, then expand the code.
+
+### HTML
 
 <details>
-<summary>HTML</summary>
+<summary>View HTML example</summary>
 
 ```html
 <h1>Hello, I’m Bayoumi</h1>
@@ -50,8 +62,10 @@ Choose a language to expand its example.
 
 </details>
 
+### Python
+
 <details>
-<summary>Python</summary>
+<summary>View Python example</summary>
 
 ```python
 skills = ["Python", "C++", "SQL"]
@@ -60,8 +74,10 @@ print(", ".join(skills))
 
 </details>
 
+### C++
+
 <details>
-<summary>C++</summary>
+<summary>View C++ example</summary>
 
 ```cpp
 #include <iostream>
@@ -72,8 +88,10 @@ int main() {
 
 </details>
 
+### C
+
 <details>
-<summary>C</summary>
+<summary>View C example</summary>
 
 ```c
 #include <stdio.h>
@@ -85,8 +103,10 @@ int main(void) {
 
 </details>
 
+### C#
+
 <details>
-<summary>C#</summary>
+<summary>View C# example</summary>
 
 ```csharp
 Console.WriteLine("Hello, v5um!");
@@ -94,8 +114,10 @@ Console.WriteLine("Hello, v5um!");
 
 </details>
 
+### SQL
+
 <details>
-<summary>SQL</summary>
+<summary>View SQL example</summary>
 
 ```sql
 SELECT name FROM skills ORDER BY name;
@@ -103,8 +125,10 @@ SELECT name FROM skills ORDER BY name;
 
 </details>
 
+### AI Automation
+
 <details>
-<summary>AI Automation</summary>
+<summary>View AI Automation example</summary>
 
 ```text
 Input → Classify → Generate → Review → Output
@@ -116,31 +140,6 @@ Input → Classify → Generate → Review → Output
 <summary>Quick challenge · What does SELECT DISTINCT do?</summary>
 
 It returns unique rows from the selected columns.
-
-</details>
-
-## Interactive forest gallery
-
-Explore the illustrated scenes. Expand a scene to reveal its animated landscape.
-
-<details>
-<summary>🌲 Dusk forest</summary>
-
-<img src="./assets/scene-dusk.svg" alt="Animated dusk forest" width="100%" />
-
-</details>
-
-<details>
-<summary>🌫️ Misty valley</summary>
-
-<img src="./assets/scene-mist.svg" alt="Animated misty valley" width="100%" />
-
-</details>
-
-<details>
-<summary>🌙 Moonlit grove</summary>
-
-<img src="./assets/scene-moon.svg" alt="Animated moonlit grove" width="100%" />
 
 </details>
 
