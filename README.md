@@ -8,7 +8,7 @@
 
 </div>
 
-[About](#about-me) · [Console](#developer-console) · [Skills](#technical-skills) · [Code lab](#code-lab) · [Connect](#connect)
+[About](#about-me) · [Console](#developer-console) · [Skills](#technical-skills) · [Connect](#connect)
 
 ## About me
 
@@ -35,113 +35,18 @@ const profile = {
 
 <div align="center">
 
-<a href="#html-example"><img src="./assets/skill-html.svg" alt="HTML" width="13%" /></a>
-<a href="#python-example"><img src="./assets/skill-python.svg" alt="Python" width="13%" /></a>
-<a href="#cpp-example"><img src="./assets/skill-cpp.svg" alt="C++" width="13%" /></a>
-<a href="#c-example"><img src="./assets/skill-c.svg" alt="C" width="13%" /></a>
-<a href="#csharp-example"><img src="./assets/skill-csharp.svg" alt="C#" width="13%" /></a>
-<a href="#sql-example"><img src="./assets/skill-sql.svg" alt="SQL" width="13%" /></a>
-<a href="#ai-automation-example"><img src="./assets/skill-ai-automation.svg" alt="AI Automation" width="13%" /></a>
+<a href="./examples/html.md"><img src="./assets/skill-html.svg" alt="HTML code lab" width="24%" /></a>
+<a href="./examples/python.md"><img src="./assets/skill-python.svg" alt="Python code lab" width="24%" /></a>
+<a href="./examples/cpp.md"><img src="./assets/skill-cpp.svg" alt="C++ code lab" width="24%" /></a>
+<a href="./examples/c.md"><img src="./assets/skill-c.svg" alt="C code lab" width="24%" /></a>
+
+<a href="./examples/csharp.md"><img src="./assets/skill-csharp.svg" alt="C# code lab" width="24%" /></a>
+<a href="./examples/sql.md"><img src="./assets/skill-sql.svg" alt="SQL code lab" width="24%" /></a>
+<a href="./examples/ai-automation.md"><img src="./assets/skill-ai-automation.svg" alt="AI Automation code lab" width="24%" /></a>
 
 </div>
 
 HTML · Python · C++ · C · C# · SQL · AI Automation
-
-## Code lab
-
-Select a skill card above to jump to its example, then expand the code.
-
-### HTML example
-
-<details>
-<summary>View HTML example</summary>
-
-```html
-<h1>Hello, I’m Bayoumi</h1>
-```
-
-</details>
-
-### Python example
-
-<details>
-<summary>View Python example</summary>
-
-```python
-skills = ["Python", "C++", "SQL"]
-print(", ".join(skills))
-```
-
-</details>
-
-### Cpp example
-
-<details>
-<summary>View C++ example</summary>
-
-```cpp
-#include <iostream>
-int main() {
-    std::cout << "Hello, v5um!\n";
-}
-```
-
-</details>
-
-### C example
-
-<details>
-<summary>View C example</summary>
-
-```c
-#include <stdio.h>
-int main(void) {
-    puts("Hello, v5um!");
-    return 0;
-}
-```
-
-</details>
-
-### CSharp example
-
-<details>
-<summary>View C# example</summary>
-
-```csharp
-Console.WriteLine("Hello, v5um!");
-```
-
-</details>
-
-### SQL example
-
-<details>
-<summary>View SQL example</summary>
-
-```sql
-SELECT name FROM skills ORDER BY name;
-```
-
-</details>
-
-### AI Automation example
-
-<details>
-<summary>View AI Automation example</summary>
-
-```text
-Input → Classify → Generate → Review → Output
-```
-
-</details>
-
-<details>
-<summary>Quick challenge · What does SELECT DISTINCT do?</summary>
-
-It returns unique rows from the selected columns.
-
-</details>
 
 ## Featured project
 
